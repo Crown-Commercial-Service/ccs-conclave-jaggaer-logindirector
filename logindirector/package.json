@@ -14,7 +14,7 @@
     "jquery": "^4.0.0"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.0.3",
+    "@rollup/plugin-commonjs": "^29.1.2",
     "@rollup/plugin-node-resolve": "^16.0.3",
     "@rollup/plugin-terser": "^1.0.0",
     "cssnano": "^9.1.2",
